@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ricky Bike Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="wrapper">
+        <header>
+            <h1>RICKY <span>BIKES</span></h1>
+            <nav>
+                <ul>
+                    <li><a href="#">BIRDS</a></li>
+                    <li><a href="#">ELECTRIC BIKES</a></li>
+                    <li><a href="#">COLLECTION</a></li>
+                    <li><a href="#">ACCESSORIES</a></li>
+                    <li><a href="#">SUMIT</a></li>
+                    <li><a href="#">GROWTH</a></li>
+                </ul>
+            </nav>
+            <div class="cart">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="count">0</span>
+            </div>
+            <div class="clear"></div>
+        </header>
+
+        <div class="hero">
+            <div class="hero-content">
+                <div class="offer">70% OFF</div>
+                <h2>Bikes for Commuters</h2>
+                <button class="btn btn-hero">BUY IT NOW</button>
+            </div>
+        </div>
+
+        <div class="form-section">
+            <div class="section-title">
+                <h3>FILL OUT THE FORM</h3>
+                <p>Let us know your preferences and we'll help you find the perfect bike for your needs.</p>
+            </div>
+            
+            <div class="columns">
+                <div class="col-1">
+                    <h4>Get Personalized Recommendations</h4>
+                    <p>Tell us about your commuting needs and we'll match you with the perfect bike from our collection.</p>
+                    
+                    <ul class="benefits">
+                        <li>
+                            <i class="fas fa-bolt"></i>
+                            <strong>LIGHTNING FAST DELIVERY</strong>
+                            <p>Get your bike delivered within 3-5 business days with our express shipping option.</p>
+                        </li>
+                        <li>
+                            <i class="fas fa-cogs"></i>
+                            <strong>COMPLETE ASSEMBLY</strong>
+                            <p>We deliver your bike fully assembled and ready to ride right out of the box.</p>
+                        </li>
+                        <li>
+                            <i class="fas fa-shield-alt"></i>
+                            <strong>EXTENDED WARRANTY</strong>
+                            <p>All our bikes come with a 3-year comprehensive warranty for your peace of mind.</p>
+                        </li>
+                        <li>
+                            <i class="fas fa-backpack"></i>
+                            <strong>FREE BACKPACK</strong>
+                            <p>Get a free waterproof backpack with every bike purchase for your daily commute.</p>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="col-2">
+                    <form id="bikeForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="bike-type">Preferred Bike Type</label>
+                            <select id="bike-type">
+                                <option value="">Select a bike type</option>
+                                <option value="city">City Commuter</option>
+                                <option value="mountain">Mountain Bike</option>
+                                <option value="electric">Electric Bike</option>
+                                <option value="road">Road Bike</option>
+                                <option value="hybrid">Hybrid Bike</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <p><strong>What accessories are you interested in?</strong></p>
+                            <div class="checkboxes">
+                                <label><input type="checkbox" name="helmet"> Helmet</label>
+                                <label><input type="checkbox" name="lock"> Bike Lock</label>
+                                <label><input type="checkbox" name="lights"> Lights</label>
+                                <label><input type="checkbox" name="bag"> Backpack</label>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-full">GET RECOMMENDATIONS</button>
+                    </form>
+                </div>
+                <div class="clear"></div>
+            </div>
+        </div>
+
+        <div class="quality">
+            <div class="section-title">
+                <h3>BEST QUALITY GUARANTEED</h3>
+                <p>We source only the highest quality components and materials to ensure your bike performs flawlessly for years to come.</p>
+            </div>
+            
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h4>Premium Materials</h4>
+                    <p>Our frames are crafted from aerospace-grade aluminum and carbon fiber for maximum strength and minimum weight.</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h4>Precision Engineering</h4>
+                    <p>Every component is precision-engineered and tested to withstand daily commuting and rigorous use.</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-check"></i>
+                    </div>
+                    <h4>Expert Support</h4>
+                    <p>Our bike experts are available 7 days a week to help with any questions or maintenance needs.</p>
+                </div>
+                <div class="clear"></div>
+            </div>
+        </div>
+
+        <footer>
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h4>MUJTABA BIKES</h4>
+                    <p>Your trusted partner for premium commuting and recreational bikes since 2010.</p>
+                    <div class="social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Bikes</a></li>
+                        <li><a href="#">Electric Bikes</a></li>
+                        <li><a href="#">Accessories</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Returns & Warranty</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">Bike Assembly</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Bike Street, Cycle City</li>
+                        <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@mujtababikes.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 9AM-6PM</li>
+                    </ul>
+                </div>
+                <div class="clear"></div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Mujtaba Bikes. All rights reserved. | Code structure inspired by John Duckett's "HTML & CSS" book</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
